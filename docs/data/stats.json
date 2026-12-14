@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:49:08.734Z",
+  "generatedAt": "2026-12-14T07:33:35.812Z",
   "login": "AnkitPorwal04",
   "name": "Ankit Porwal",
   "avatarUrl": "https://avatars.githubusercontent.com/u/96345105?u=85d14f9f24819fdc011dae4e4af3f524ae5ee682&v=4",
@@ -12,9 +12,9 @@
   "totalRepos": 47,
   "totalPRs": 57,
   "totalIssues": 0,
-  "totalCommits": 3827,
+  "totalCommits": 3834,
   "commitsYearLabel": "2021–2026",
-  "contributionsThisYear": 2812,
+  "contributionsThisYear": 2814,
   "languages": [
     {
       "name": "TypeScript",
@@ -34,12 +34,12 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 597700
+      "size": 597740
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 204600
+      "size": 204612
     },
     {
       "name": "Swift",
@@ -1538,6 +1538,10 @@
       {
         "date": "2026-12-13",
         "contributionCount": 7
+      },
+      {
+        "date": "2026-12-14",
+        "contributionCount": 7
       }
     ],
     "monthly": [
@@ -1591,7 +1595,7 @@
       },
       {
         "month": "2026-12",
-        "count": 142
+        "count": 149
       }
     ]
   },
@@ -1678,11 +1682,11 @@
     },
     {
       "name": "RAG_Project",
-      "description": "Retrieval-augmented generation over custom document collections - FAISS semantic search paired with LLM reasoning, served via Streamlit",
+      "description": "ContextIQ: webpage Q&A with Groq, Ollama embeddings, FAISS retrieval, and a Streamlit interface.",
       "url": "https://github.com/AnkitPorwal04/RAG_Project",
       "stars": 4,
       "forks": 0,
-      "pushedAt": "2025-08-01T05:25:52Z",
+      "pushedAt": "2026-12-14T06:35:28Z",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B"
     },
