@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:33:35.812Z",
+  "generatedAt": "2026-12-15T09:53:21.634Z",
   "login": "AnkitPorwal04",
   "name": "Ankit Porwal",
   "avatarUrl": "https://avatars.githubusercontent.com/u/96345105?u=85d14f9f24819fdc011dae4e4af3f524ae5ee682&v=4",
@@ -7,14 +7,14 @@
   "createdAt": "2021-12-18T15:08:59Z",
   "followers": 16,
   "following": 13,
-  "totalStars": 151,
+  "totalStars": 152,
   "totalForks": 11,
   "totalRepos": 47,
   "totalPRs": 57,
   "totalIssues": 0,
-  "totalCommits": 3834,
+  "totalCommits": 3850,
   "commitsYearLabel": "2021–2026",
-  "contributionsThisYear": 2814,
+  "contributionsThisYear": 2830,
   "languages": [
     {
       "name": "TypeScript",
@@ -24,7 +24,7 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 964237
+      "size": 964256
     },
     {
       "name": "CSS",
@@ -34,12 +34,12 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 597740
+      "size": 597807
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 204612
+      "size": 204622
     },
     {
       "name": "Swift",
@@ -1541,7 +1541,11 @@
       },
       {
         "date": "2026-12-14",
-        "contributionCount": 7
+        "contributionCount": 15
+      },
+      {
+        "date": "2026-12-15",
+        "contributionCount": 8
       }
     ],
     "monthly": [
@@ -1595,7 +1599,7 @@
       },
       {
         "month": "2026-12",
-        "count": 149
+        "count": 165
       }
     ]
   },
@@ -1609,6 +1613,16 @@
       "pushedAt": "2026-08-11T13:16:22Z",
       "language": "Python",
       "languageColor": "#3572A5"
+    },
+    {
+      "name": "WINTER_IS_COMING",
+      "description": "❄︎ Endless snow for your Mac desktop — piles, snowballs, snowmen, and avalanche auto-clear. Install via npm.",
+      "url": "https://github.com/AnkitPorwal04/WINTER_IS_COMING",
+      "stars": 5,
+      "forks": 1,
+      "pushedAt": "2026-11-19T05:24:55Z",
+      "language": "Swift",
+      "languageColor": "#F05138"
     },
     {
       "name": "BlogsByAnkit",
@@ -1659,16 +1673,6 @@
       "pushedAt": "2023-10-04T12:55:46Z",
       "language": "CSS",
       "languageColor": "#663399"
-    },
-    {
-      "name": "WINTER_IS_COMING",
-      "description": "❄︎ Endless snow for your Mac desktop — piles, snowballs, snowmen, and avalanche auto-clear. Install via npm.",
-      "url": "https://github.com/AnkitPorwal04/WINTER_IS_COMING",
-      "stars": 4,
-      "forks": 1,
-      "pushedAt": "2026-11-19T05:24:55Z",
-      "language": "Swift",
-      "languageColor": "#F05138"
     },
     {
       "name": "Interview_prep",

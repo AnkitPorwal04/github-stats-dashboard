@@ -12,13 +12,13 @@
   <rect x="0.5" y="0.5" rx="6" width="619" height="379" fill="transparent" stroke="transparent"/>
   <text x="25" y="38" class="header fade">Most Used Languages</text>
   <g transform="rotate(-90 310 190)"><circle cx="310" cy="190" r="92" fill="none" stroke="#8b7bff" stroke-width="30"
-      stroke-dasharray="195.23 382.83" stroke-dashoffset="0.00"
+      stroke-dasharray="195.22 382.83" stroke-dashoffset="0.00"
       class="seg" style="animation-delay:250ms" /><circle cx="310" cy="190" r="92" fill="none" stroke="#22d3ee" stroke-width="30"
-      stroke-dasharray="135.88 442.17" stroke-dashoffset="-198.23"
+      stroke-dasharray="135.88 442.17" stroke-dashoffset="-198.22"
       class="seg" style="animation-delay:370ms" /><circle cx="310" cy="190" r="92" fill="none" stroke="#f6c945" stroke-width="30"
-      stroke-dasharray="109.62 468.43" stroke-dashoffset="-337.11"
+      stroke-dasharray="109.62 468.44" stroke-dashoffset="-337.10"
       class="seg" style="animation-delay:490ms" /><circle cx="310" cy="190" r="92" fill="none" stroke="#4f9dff" stroke-width="30"
-      stroke-dasharray="83.10 494.96" stroke-dashoffset="-449.73"
+      stroke-dasharray="83.10 494.95" stroke-dashoffset="-449.72"
       class="seg" style="animation-delay:610ms" /><circle cx="310" cy="190" r="92" fill="none" stroke="#fb7185" stroke-width="30"
       stroke-dasharray="26.47 551.58" stroke-dashoffset="-535.83"
       class="seg" style="animation-delay:730ms" /><circle cx="310" cy="190" r="92" fill="none" stroke="#34d399" stroke-width="30"
