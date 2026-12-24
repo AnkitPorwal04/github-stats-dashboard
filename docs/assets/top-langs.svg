@@ -12,38 +12,38 @@
   <rect x="0.5" y="0.5" rx="6" width="619" height="379" fill="transparent" stroke="transparent"/>
   <text x="25" y="38" class="header fade">Most Used Languages</text>
   <g transform="rotate(-90 310 190)"><circle cx="310" cy="190" r="92" fill="none" stroke="#8b7bff" stroke-width="30"
-      stroke-dasharray="225.74 352.31" stroke-dashoffset="0.00"
+      stroke-dasharray="224.78 353.27" stroke-dashoffset="0.00"
       class="seg" style="animation-delay:250ms" /><circle cx="310" cy="190" r="92" fill="none" stroke="#22d3ee" stroke-width="30"
-      stroke-dasharray="116.26 461.79" stroke-dashoffset="-228.74"
+      stroke-dasharray="115.76 462.29" stroke-dashoffset="-227.78"
       class="seg" style="animation-delay:370ms" /><circle cx="310" cy="190" r="92" fill="none" stroke="#f6c945" stroke-width="30"
-      stroke-dasharray="96.09 481.96" stroke-dashoffset="-348.00"
+      stroke-dasharray="95.68 482.38" stroke-dashoffset="-346.54"
       class="seg" style="animation-delay:490ms" /><circle cx="310" cy="190" r="92" fill="none" stroke="#4f9dff" stroke-width="30"
-      stroke-dasharray="72.28 505.77" stroke-dashoffset="-447.09"
+      stroke-dasharray="71.96 506.09" stroke-dashoffset="-445.21"
       class="seg" style="animation-delay:610ms" /><circle cx="310" cy="190" r="92" fill="none" stroke="#fb7185" stroke-width="30"
-      stroke-dasharray="41.73 536.33" stroke-dashoffset="-522.37"
+      stroke-dasharray="43.97 534.08" stroke-dashoffset="-520.18"
       class="seg" style="animation-delay:730ms" /><circle cx="310" cy="190" r="92" fill="none" stroke="#34d399" stroke-width="30"
-      stroke-dasharray="7.95 570.10" stroke-dashoffset="-567.10"
+      stroke-dasharray="7.91 570.15" stroke-dashoffset="-567.15"
       class="seg" style="animation-delay:850ms" /></g>
   
     <g class="stagger" style="animation-delay:500ms">
-      <circle cx="428.4" cy="149.8" r="5.5" fill="#8b7bff"/>
-      <text x="439.4" y="149.8" text-anchor="start" dominant-baseline="middle" class="lang">TypeScript <tspan class="pct">39.6%</tspan></text>
+      <circle cx="428.1" cy="149.2" r="5.5" fill="#8b7bff"/>
+      <text x="439.1" y="149.2" text-anchor="start" dominant-baseline="middle" class="lang">TypeScript <tspan class="pct">39.4%</tspan></text>
     </g>
     <g class="stagger" style="animation-delay:610ms">
-      <circle cx="310.9" cy="315.0" r="5.5" fill="#22d3ee"/>
-      <text x="321.9" y="315.0" text-anchor="start" dominant-baseline="middle" class="lang">Python <tspan class="pct">20.6%</tspan></text>
+      <circle cx="312.5" cy="315.0" r="5.5" fill="#22d3ee"/>
+      <text x="323.5" y="315.0" text-anchor="start" dominant-baseline="middle" class="lang">Python <tspan class="pct">20.5%</tspan></text>
     </g>
     <g class="stagger" style="animation-delay:720ms">
-      <circle cx="194.4" cy="237.7" r="5.5" fill="#f6c945"/>
-      <text x="183.4" y="237.7" text-anchor="end" dominant-baseline="middle" class="lang">CSS <tspan class="pct">17.1%</tspan></text>
+      <circle cx="195.3" cy="239.8" r="5.5" fill="#f6c945"/>
+      <text x="184.3" y="239.8" text-anchor="end" dominant-baseline="middle" class="lang">CSS <tspan class="pct">17.1%</tspan></text>
     </g>
     <g class="stagger" style="animation-delay:830ms">
-      <circle cx="203.9" cy="124.0" r="5.5" fill="#4f9dff"/>
-      <text x="192.9" y="124.0" text-anchor="end" dominant-baseline="middle" class="lang">JavaScript <tspan class="pct">13.0%</tspan></text>
+      <circle cx="202.4" cy="126.3" r="5.5" fill="#4f9dff"/>
+      <text x="191.4" y="126.3" text-anchor="end" dominant-baseline="middle" class="lang">JavaScript <tspan class="pct">13.0%</tspan></text>
     </g>
     <g class="stagger" style="animation-delay:940ms">
-      <circle cx="265.7" cy="73.1" r="5.5" fill="#fb7185"/>
-      <text x="254.7" y="73.1" text-anchor="end" dominant-baseline="middle" class="lang">HTML <tspan class="pct">7.7%</tspan></text>
+      <circle cx="264.4" cy="73.6" r="5.5" fill="#fb7185"/>
+      <text x="253.4" y="73.6" text-anchor="end" dominant-baseline="middle" class="lang">HTML <tspan class="pct">8.1%</tspan></text>
     </g>
     <g class="stagger" style="animation-delay:1050ms">
       <circle cx="302.6" cy="65.2" r="5.5" fill="#34d399"/>
