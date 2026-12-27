@@ -2,6 +2,7 @@
 //   docs/data/stats.json     -> consumed by the static dashboard
 //   docs/assets/stats.svg    -> embeddable summary card
 //   docs/assets/top-langs.svg-> embeddable top-languages card
+//   docs/assets/activity.svg -> embeddable 30-day activity card
 //
 // Zero runtime dependencies (Node >=18 native fetch).
 //
@@ -13,7 +14,7 @@
 import { writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { statsCard, topLangsCard, THEME } from '../src/svg/cards.mjs';
+import { statsCard, topLangsCard, activityCard, THEME } from '../src/svg/cards.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -237,7 +238,8 @@ async function main() {
   await mkdir(assetsDir, { recursive: true });
   await writeFile(join(assetsDir, 'stats.svg'), statsCard(stats, THEME));
   await writeFile(join(assetsDir, 'top-langs.svg'), topLangsCard(stats.languages, THEME));
-  console.log(`Wrote ${assetsDir}/stats.svg and top-langs.svg`);
+  await writeFile(join(assetsDir, 'activity.svg'), activityCard(stats.timeline, THEME));
+  console.log(`Wrote ${assetsDir}/stats.svg, top-langs.svg and activity.svg`);
 
   console.log('Done.');
 }

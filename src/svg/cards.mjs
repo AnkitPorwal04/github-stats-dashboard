@@ -146,3 +146,76 @@ const commit = (c) => icon('M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1
 const pr = (c) => icon('M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z', c);
 const issue = (c) => icon('M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z', c);
 const people = (c) => icon('M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Z', c);
+
+// ---------------------------------------------------------------------------
+// Daily activity card — the latest 30 days of the published calendar.
+// Static SVG: no script, external dependencies, or animation required.
+// ---------------------------------------------------------------------------
+export function activityCard(timeline, theme = THEME) {
+  const dayMs = 86_400_000;
+  const days = new Map();
+  for (const entry of timeline?.days ?? []) {
+    const date = entry?.date;
+    const count = entry?.contributionCount;
+    if (typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date) ||
+        !Number.isSafeInteger(count) || count < 0) continue;
+    const stamp = Date.parse(`${date}T00:00:00Z`);
+    if (!Number.isFinite(stamp) || new Date(stamp).toISOString().slice(0, 10) !== date) continue;
+    days.set(date, count);
+  }
+  const latest = [...days.keys()].sort().at(-1);
+  const width = 780, height = 310;
+  const left = 56, right = width - 24, top = 83, bottom = 244;
+  const label = date => new Date(`${date}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+  const window = latest ? Array.from({ length: 30 }, (_, i) => {
+    const date = new Date(Date.parse(`${latest}T00:00:00Z`) - (29 - i) * dayMs).toISOString().slice(0, 10);
+    return { date, count: days.get(date) ?? null };
+  }) : [];
+  const known = window.filter(d => d.count !== null);
+  const total = known.reduce((sum, d) => sum + d.count, 0);
+  const maximum = Math.max(1, ...known.map(d => d.count));
+  const magnitude = 10 ** Math.floor(Math.log10(maximum));
+  const scale = [1, 2, 5, 10].map(n => n * magnitude).find(n => n >= maximum);
+  const step = (right - left) / 30;
+  const number = n => n.toFixed(2);
+  const range = window.length ? `${label(window[0].date)} – ${label(latest)}, ${latest.slice(0, 4)}` : '';
+  const title = 'Contribution Activity';
+  const description = known.length
+    ? `${range}. ${total} contributions over ${known.length} available days. ${known.map(d => `${d.date}: ${d.count}`).join('; ')}.`
+    : 'No contribution calendar data available.';
+  const ticks = [...new Set([0, Math.floor(scale / 2), scale])];
+  const grid = ticks.map(t => {
+    const y = bottom - (bottom - top) * t / scale;
+    return `<line x1="${left}" y1="${number(y)}" x2="${right}" y2="${number(y)}" stroke="#36394c" stroke-width="1"/><text class="tick" x="${left - 10}" y="${number(y + 4)}" text-anchor="end">${t}</text>`;
+  }).join('\n');
+  const bars = window.map((d, i) => {
+    const x = left + step * (i + 0.5);
+    const heading = `<title>${d.date}: ${d.count === null ? 'unavailable' : `${d.count} contributions`}</title>`;
+    if (d.count === null) return `<path d="M${number(x - 3)} ${bottom - 3}l6 6m0 -6l-6 6" stroke="#697386" fill="none">${heading}</path>`;
+    if (d.count === 0) return `<circle cx="${number(x)}" cy="${bottom - 1}" r="2" fill="#9f7aea">${heading}</circle>`;
+    const h = (bottom - top) * d.count / scale;
+    return `<rect x="${number(x - step * 0.34)}" y="${number(bottom - h)}" width="${number(step * 0.68)}" height="${number(h)}" rx="2" fill="url(#activity-fill)">${heading}</rect>`;
+  }).join('\n');
+  const labels = window.map((d, i) => {
+    if (![0, 6, 12, 18, 24, 29].includes(i)) return '';
+    const x = left + step * (i + 0.5);
+    return `<text x="${number(x)}" y="${bottom + 20}" text-anchor="middle" class="tick">${label(d.date)}</text>`;
+  }).join('\n');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="activity-title activity-desc">
+  <title id="activity-title">${title}</title>
+  <desc id="activity-desc">${esc(description)}</desc>
+  <defs><linearGradient id="activity-fill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#9f7aea"/><stop offset="1" stop-color="${theme.title}"/></linearGradient></defs>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    .tick { font-size: 11px; fill: #b9c0cc; }
+  </style>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="#1a1b27" stroke="#303449"/>
+  <text x="24" y="34" fill="#c9d1d9" font-size="19" font-weight="600">${title}</text>
+  <text x="24" y="58" fill="#b9c0cc" font-size="12">${known.length ? esc(range) : 'Last 30 days'}</text>
+  ${known.length ? `<text x="${right}" y="34" text-anchor="end" fill="#9f7aea" font-size="21" font-weight="700">${total}</text><text x="${right}" y="54" text-anchor="end" fill="#b9c0cc" font-size="12">contributions</text>
+  ${grid}
+  ${bars}
+  ${labels}
+  <text x="24" y="292" fill="#b9c0cc" font-size="11">Daily GitHub contribution calendar · last 30 days${known.length < 30 ? ` · ${30 - known.length} unavailable` : ''}</text>` : '<text x="390" y="160" text-anchor="middle" fill="#b9c0cc" font-size="14">No contribution calendar data available.</text>'}
+</svg>`;
+}

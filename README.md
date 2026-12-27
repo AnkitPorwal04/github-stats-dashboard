@@ -2,11 +2,12 @@
 
 Self-hosted GitHub statistics — a **static dashboard** (GitHub Pages) plus **embeddable SVG cards** for your profile README. No external service, no rate limits, zero runtime dependencies.
 
-A scheduled GitHub Action fetches your stats from the GitHub GraphQL API, writes `docs/data/stats.json` and two SVG cards into the repo, and commits them. The dashboard reads the committed JSON in the browser — so **no token is ever exposed client-side**.
+A scheduled GitHub Action fetches your stats from the GitHub GraphQL API, writes `docs/data/stats.json` and three SVG cards into the repo, and commits them. The dashboard reads the committed JSON in the browser — so **no token is ever exposed client-side**.
 
 - **Live dashboard:** `https://ankitporwal04.github.io/github-stats-dashboard/`
 - **Stats card:** `docs/assets/stats.svg`
 - **Languages card:** `docs/assets/top-langs.svg`
+- **30-day contribution activity:** `docs/assets/activity.svg`
 
 ---
 
@@ -16,7 +17,7 @@ A scheduled GitHub Action fetches your stats from the GitHub GraphQL API, writes
 scripts/fetch-stats.mjs   GraphQL → docs/data/stats.json + docs/assets/*.svg
 src/svg/cards.mjs         SVG card templates (theme #6c63ff)
 docs/                     static dashboard served by GitHub Pages
-.github/workflows/        scheduled regenerate-and-commit (every 12h)
+.github/workflows/        scheduled regenerate-and-commit (every 6h)
 ```
 
 The dashboard and the embeddable cards share the same generated data, so they never disagree.
@@ -35,7 +36,7 @@ GH_TOKEN="$(gh auth token)" GH_USER=AnkitPorwal04 npm run build
 
 ### 2. Automatic updates
 
-`.github/workflows/update-stats.yml` runs every 12 hours (and on manual dispatch). By default it uses the built-in `GITHUB_TOKEN`, which can read **public** contributions.
+`.github/workflows/update-stats.yml` runs every 6 hours (and on manual dispatch). By default it uses the built-in `GITHUB_TOKEN`, which can read **public** contributions.
 
 To include **private** contribution counts (your original setup used `count_private=true`), add a Personal Access Token:
 
