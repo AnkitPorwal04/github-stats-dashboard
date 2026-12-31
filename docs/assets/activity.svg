@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="310" viewBox="0 0 780 310" role="img" aria-labelledby="activity-title activity-desc">
   <title id="activity-title">Contribution Activity</title>
-  <desc id="activity-desc">Dec 2 – Dec 31, 2026. 691 contributions over 30 available days. 2026-12-02: 9; 2026-12-03: 16; 2026-12-04: 20; 2026-12-05: 10; 2026-12-06: 5; 2026-12-07: 18; 2026-12-08: 13; 2026-12-09: 4; 2026-12-10: 10; 2026-12-11: 12; 2026-12-12: 8; 2026-12-13: 7; 2026-12-14: 15; 2026-12-15: 12; 2026-12-16: 10; 2026-12-17: 13; 2026-12-18: 9; 2026-12-19: 9; 2026-12-20: 17; 2026-12-21: 84; 2026-12-22: 123; 2026-12-23: 74; 2026-12-24: 62; 2026-12-25: 34; 2026-12-26: 36; 2026-12-27: 18; 2026-12-28: 22; 2026-12-29: 14; 2026-12-30: 6; 2026-12-31: 1.</desc>
+  <desc id="activity-desc">Dec 2 – Dec 31, 2026. 693 contributions over 30 available days. 2026-12-02: 9; 2026-12-03: 16; 2026-12-04: 20; 2026-12-05: 10; 2026-12-06: 5; 2026-12-07: 18; 2026-12-08: 13; 2026-12-09: 4; 2026-12-10: 10; 2026-12-11: 12; 2026-12-12: 8; 2026-12-13: 7; 2026-12-14: 15; 2026-12-15: 12; 2026-12-16: 10; 2026-12-17: 13; 2026-12-18: 9; 2026-12-19: 9; 2026-12-20: 17; 2026-12-21: 84; 2026-12-22: 123; 2026-12-23: 74; 2026-12-24: 62; 2026-12-25: 34; 2026-12-26: 36; 2026-12-27: 18; 2026-12-28: 22; 2026-12-29: 14; 2026-12-30: 6; 2026-12-31: 3.</desc>
   <defs><linearGradient id="activity-fill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#9f7aea"/><stop offset="1" stop-color="#6c63ff"/></linearGradient></defs>
   <style>
     text { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
@@ -9,7 +9,7 @@
   <rect x="0.5" y="0.5" width="779" height="309" rx="12" fill="#1a1b27" stroke="#303449"/>
   <text x="24" y="34" fill="#c9d1d9" font-size="19" font-weight="600">Contribution Activity</text>
   <text x="24" y="58" fill="#b9c0cc" font-size="12">Dec 2 – Dec 31, 2026</text>
-  <text x="756" y="34" text-anchor="end" fill="#9f7aea" font-size="21" font-weight="700">691</text><text x="756" y="54" text-anchor="end" fill="#b9c0cc" font-size="12">contributions</text>
+  <text x="756" y="34" text-anchor="end" fill="#9f7aea" font-size="21" font-weight="700">693</text><text x="756" y="54" text-anchor="end" fill="#b9c0cc" font-size="12">contributions</text>
   <line x1="56" y1="244.00" x2="756" y2="244.00" stroke="#36394c" stroke-width="1"/><text class="tick" x="46" y="248.00" text-anchor="end">0</text>
 <line x1="56" y1="163.50" x2="756" y2="163.50" stroke="#36394c" stroke-width="1"/><text class="tick" x="46" y="167.50" text-anchor="end">100</text>
 <line x1="56" y1="83.00" x2="756" y2="83.00" stroke="#36394c" stroke-width="1"/><text class="tick" x="46" y="87.00" text-anchor="end">200</text>
@@ -42,7 +42,7 @@
 <rect x="666.40" y="226.29" width="15.87" height="17.71" rx="2" fill="url(#activity-fill)"><title>2026-12-28: 22 contributions</title></rect>
 <rect x="689.73" y="232.73" width="15.87" height="11.27" rx="2" fill="url(#activity-fill)"><title>2026-12-29: 14 contributions</title></rect>
 <rect x="713.07" y="239.17" width="15.87" height="4.83" rx="2" fill="url(#activity-fill)"><title>2026-12-30: 6 contributions</title></rect>
-<rect x="736.40" y="243.19" width="15.87" height="0.81" rx="2" fill="url(#activity-fill)"><title>2026-12-31: 1 contributions</title></rect>
+<rect x="736.40" y="241.59" width="15.87" height="2.42" rx="2" fill="url(#activity-fill)"><title>2026-12-31: 3 contributions</title></rect>
   <text x="67.67" y="264" text-anchor="middle" class="tick">Dec 2</text>
 
 
