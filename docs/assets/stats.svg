@@ -18,7 +18,7 @@
     </g>
     <g class="stagger" style="animation-delay:600ms" transform="translate(25, 80)">
       <g transform="translate(0, -9)"><svg viewBox="0 0 16 16" width="16" height="16" fill="#6c63ff"><path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/></svg></g>
-      <text class="stat" x="26" y="0">Total Commits (2021–2026):</text>
+      <text class="stat" x="26" y="0">Total Commits (2021–2027):</text>
       <text class="stat value" x="220" y="0">4.2k</text>
     </g>
     <g class="stagger" style="animation-delay:750ms" transform="translate(25, 105)">
